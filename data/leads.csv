@@ -1,0 +1,194 @@
+found_by,kind,claude_blind,qwen_says,glimmer_says,qwen_again,qwen_stricter
+Qwen 4,side note,new bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,new bug,likely,not asked,not asked,likely
+Qwen 4,finding,minor bug,false alarm,confirmed,not asked,confirmed
+Qwen 4,side note,minor bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,minor bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,minor bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,already found,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,already found,false alarm,can't tell,not asked,can't tell
+Qwen 4,finding,same in Bitcoin Core,can't tell,false alarm,not asked,false alarm
+Qwen 4,finding,same in Bitcoin Core,confirmed,not asked,not asked,confirmed
+Qwen 4,finding,same in Bitcoin Core,confirmed,not asked,not asked,confirmed
+Qwen 4,finding,same in Bitcoin Core,confirmed,not asked,not asked,false alarm
+Qwen 4,finding,same in Bitcoin Core,false alarm,false alarm,not asked,can't tell
+Qwen 4,side note,same in Bitcoin Core,can't tell,can't tell,not asked,can't tell
+Qwen 4,finding,not a bug,can't tell,can't tell,not asked,false alarm
+Qwen 4,finding,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,finding,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,finding,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,finding,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,finding,not a bug,likely,not asked,not asked,can't tell
+Qwen 4,finding,not a bug,likely,not asked,not asked,likely
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,can't tell,can't tell,not asked,likely
+Qwen 4,side note,not a bug,can't tell,confirmed,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,can't tell,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,can't tell,likely,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,can't tell,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,false alarm,not asked,false alarm
+Qwen 4,side note,not a bug,false alarm,likely,not asked,can't tell
+Qwen 4,side note,not a bug,false alarm,likely,not asked,false alarm
+Glimmer 1.5,finding,minor bug,likely,not asked,can't tell,likely
+Glimmer 1.5,finding,already found,can't tell,likely,can't tell,can't tell
+Glimmer 1.5,finding,already found,confirmed,not asked,confirmed,confirmed
+Glimmer 1.5,finding,already found,false alarm,confirmed,false alarm,confirmed
+Glimmer 1.5,finding,already found,likely,not asked,confirmed,confirmed
+Glimmer 1.5,side note,already found,can't tell,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,already found,can't tell,confirmed,can't tell,can't tell
+Glimmer 1.5,side note,already found,confirmed,not asked,confirmed,can't tell
+Glimmer 1.5,side note,already found,false alarm,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,already found,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,already found,likely,not asked,can't tell,false alarm
+Glimmer 1.5,finding,same in Bitcoin Core,confirmed,not asked,confirmed,confirmed
+Glimmer 1.5,finding,not a bug,can't tell,confirmed,likely,can't tell
+Glimmer 1.5,finding,not a bug,false alarm,confirmed,confirmed,confirmed
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,can't tell,likely
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,confirmed,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,false alarm,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,false alarm,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,false alarm,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,can't tell,likely,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,can't tell,likely,likely,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,can't tell,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,confirmed,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,can't tell,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,confirmed,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,confirmed,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,can't tell
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,false alarm,false alarm,false alarm,false alarm
+Glimmer 1.5,side note,not a bug,likely,not asked,can't tell,can't tell
+Glimmer 1.5,side note,not a bug,likely,not asked,likely,likely

@@ -1,0 +1,10 @@
+question,scans,hours,flags,checked_by_claude,real
+Are Litecoin's own changes right?,4,11.17,669,123,20
+What would a user notice?,3,18.84,636,546,38
+"What got worse, or got lost, since the last release?",4,16.06,537,264,20
+What hides in the hardest parts?,5,21.16,431,382,12
+What does bad input do?,2,7.06,237,54,7
+What does the code take for granted?,1,5.0,196,165,8
+What breaks when you upgrade?,1,2.15,106,5,4
+Which newer fixes are missing?,2,1.83,65,52,18
+Which Bitcoin names and numbers were left behind?,1,0.11,16,16,9

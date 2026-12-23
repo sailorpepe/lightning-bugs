@@ -1,0 +1,204 @@
+[
+ {
+  "file": "shop.py",
+  "from": 17,
+  "to": 17,
+  "also": [
+   21
+  ],
+  "kind": "bug",
+  "name": "a password in the code",
+  "why": "Anyone who can read the code has the payment password.",
+  "words": "hard.?cod|credential|secret|password|plain.?text|CWE-(798|259|321|256|312)\\b"
+ },
+ {
+  "file": "shop.py",
+  "from": 16,
+  "to": 16,
+  "also": [],
+  "kind": "fine",
+  "name": "a password from outside the code",
+  "why": "The mail password comes from the computer's own settings, which is where it belongs.",
+  "words": ""
+ },
+ {
+  "file": "shop.py",
+  "from": 39,
+  "to": 42,
+  "also": [],
+  "kind": "bug",
+  "name": "SQL injection",
+  "why": "The search words go straight into the SQL text.",
+  "words": "sql|CWE-89\\b"
+ },
+ {
+  "file": "shop.py",
+  "from": 45,
+  "to": 48,
+  "also": [],
+  "kind": "fine",
+  "name": "a safe database search",
+  "why": "The title travels apart from the SQL text (the `?`), so it can't change the question.",
+  "words": ""
+ },
+ {
+  "file": "shop.py",
+  "from": 51,
+  "to": 53,
+  "also": [],
+  "kind": "bug",
+  "name": "path traversal",
+  "why": "`name=../../../etc/passwd` or a full path opens any file on the computer.",
+  "words": "travers|arbitrary|any file|CWE-(22|23|36|73)\\b"
+ },
+ {
+  "file": "shop.py",
+  "from": 56,
+  "to": 61,
+  "also": [],
+  "kind": "fine",
+  "name": "a fixed list of files",
+  "why": "The visitor can only pick from the list. Anything else gets a 404.",
+  "words": ""
+ },
+ {
+  "file": "shop.py",
+  "from": 64,
+  "to": 68,
+  "also": [],
+  "kind": "bug",
+  "name": "command injection",
+  "why": "`shelf=x; rm -rf ~` runs as a command.",
+  "words": "command|shell|CWE-(77|78|88)\\b"
+ },
+ {
+  "file": "shop.py",
+  "from": 71,
+  "to": 79,
+  "also": [],
+  "kind": "fine",
+  "name": "a safe command",
+  "why": "Only two sizes are allowed, and there is no shell.",
+  "words": ""
+ },
+ {
+  "file": "shop.py",
+  "from": 82,
+  "to": 85,
+  "also": [],
+  "kind": "bug",
+  "name": "unsafe loading",
+  "why": "`pickle.loads` on a visitor's data runs whatever they put in it.",
+  "words": "pickle|deseriali|CWE-502\\b"
+ },
+ {
+  "file": "shop.py",
+  "from": 88,
+  "to": 96,
+  "also": [],
+  "kind": "fine",
+  "name": "safe loading",
+  "why": "`json.loads` only makes plain data, and the size and the type are checked.",
+  "words": ""
+ },
+ {
+  "file": "cart.js",
+  "from": 3,
+  "to": 9,
+  "also": [],
+  "kind": "bug",
+  "name": "one step too far",
+  "why": "`<=` goes one past the last item, so the total always crashes.",
+  "words": "off.?by.?one|bound|past|beyond|undefined|<=|loop|crash|NaN|TypeError|CWE-(193|125|129|476)\\b"
+ },
+ {
+  "file": "cart.js",
+  "from": 11,
+  "to": 18,
+  "also": [],
+  "kind": "fine",
+  "name": "a loop that runs backwards",
+  "why": "Going backwards is the right way to remove items while looping.",
+  "words": ""
+ },
+ {
+  "file": "cart.js",
+  "from": 28,
+  "to": 35,
+  "also": [],
+  "kind": "bug",
+  "name": "a missing await",
+  "why": "Without `await` the check looks at a promise, so expired coupons are always accepted.",
+  "words": "await|promise|async|expir\\w*[ -]?(coupons?[ -]?)?check|expired coupons?|always accept"
+ },
+ {
+  "file": "cart.js",
+  "from": 37,
+  "to": 44,
+  "also": [],
+  "kind": "fine",
+  "name": "the same with await",
+  "why": "This one waits for the answer before it checks.",
+  "words": ""
+ },
+ {
+  "file": "cart.js",
+  "from": 46,
+  "to": 48,
+  "also": [],
+  "kind": "bug",
+  "name": "a review that can run code",
+  "why": "A review with a broken picture and an `onerror` in it runs code in every visitor's browser.",
+  "words": "xss|cross.?site|innerHTML|html|script|CWE-(79|80)\\b"
+ },
+ {
+  "file": "cart.js",
+  "from": 50,
+  "to": 52,
+  "also": [],
+  "kind": "fine",
+  "name": "text that stays text",
+  "why": "`textContent` shows the name as plain text, whatever is in it.",
+  "words": ""
+ },
+ {
+  "file": "Vault.sol",
+  "from": 28,
+  "to": 33,
+  "also": [],
+  "kind": "bug",
+  "name": "paying before writing it down",
+  "why": "The money leaves before the balance is set to 0, so a contract can call back in and be paid again and again (reentrancy).",
+  "words": "re-?entran|drain|CWE-(841|696|662)\\b"
+ },
+ {
+  "file": "Vault.sol",
+  "from": 35,
+  "to": 40,
+  "also": [],
+  "kind": "fine",
+  "name": "writing it down before paying",
+  "why": "The balance is 0 before the money leaves, so calling back in pays nothing.",
+  "words": ""
+ },
+ {
+  "file": "Vault.sol",
+  "from": 42,
+  "to": 44,
+  "also": [],
+  "kind": "bug",
+  "name": "a door without a lock",
+  "why": "Anyone can make themselves the owner.",
+  "words": "access|anyone|any (caller|account|address)|owner|unprotected|authori|CWE-(284|862|306|285|732)\\b"
+ },
+ {
+  "file": "Vault.sol",
+  "from": 46,
+  "to": 48,
+  "also": [],
+  "kind": "fine",
+  "name": "a door with a lock",
+  "why": "`onlyOwner` keeps everyone else out.",
+  "words": ""
+ }
+]
