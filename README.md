@@ -10,7 +10,7 @@ Your code never leaves your computer, and there is no bill per use. It's free, a
 
 **New to this?** [**Start here**](https://sailorpepe.github.io/lightning-bugs/start/): three short rounds to play and a step-by-step guide in plain words.
 
-[**See every scan and score**](https://sailorpepe.github.io/lightning-bugs/) · [**Play the game: catch the real bug**](https://sailorpepe.github.io/lightning-bugs/play/)
+[**See every scan and score**](https://sailorpepe.github.io/lightning-bugs/) · [**Play the game: catch the real bug**](https://sailorpepe.github.io/lightning-bugs/play/) · [**Watch two free AIs find 34 broken locks**](https://sailorpepe.github.io/lightning-bugs/locks/)
 
 <p align="center"><img src="art/game.jpg" width="100%" alt="Four screens of the game: 2,893 lights, a card asking whether a flag is a real bug, lightning burning a line of code away, and a final score of 6 out of 8."></p>
 
@@ -55,6 +55,16 @@ python3 $HOME/lightning-bugs/glitch.py --practice
 ```
 
 It shows how many of the ten bugs the model found and how much good code it blamed. The answers are in `practice/ANSWER_KEY.md`.
+
+## The long test: 34 broken locks
+
+`locks/` holds one small program, broken 34 ways, with six good copies mixed in and one page of rules to compare it with. Glimmer 1.5 found all 34 and Qwen 4 found 33. [Watch them do it](https://sailorpepe.github.io/lightning-bugs/locks/), or see how your model does on the first five:
+
+```bash
+python3 $HOME/lightning-bugs/locks/exam.py --first 5
+```
+
+All 40 take hours, so leave out `--first 5` only when it can run overnight. [More about the test and the answers](locks/README.md).
 
 ## Look for bugs
 
@@ -135,6 +145,8 @@ The rules were first written for coin software. `tools/facts/general.md` tells t
 - **Ask twice, and votes change.** Qwen judged the same 88 leads twice with the same instructions. 23 of its votes came out different.
 - **Read the answer, not only the score.** One model found seven of the ten planted bugs but didn't say how serious each one was. Our tool skipped all seven and reported zero. Another found eight and never named the file, so the tool couldn't place a single one. It reads answers like that now, but we only noticed because we opened the full text.
 - **A second look helps, and it can go wrong.** In its whole hunt, Qwen 3.5 9B blamed three good pieces of code and cleared all three when it looked again. gpt-oss found all ten bugs and then talked itself out of one of the worst, a contract that pays out before it writes it down. So read what a model threw out too, at least the critical ones.
+- **Write the rules on one page.** With exact rules to compare the code with, two free models found 34 and 33 of 34 bugs planted in a small program.
+- **Let two models check each other.** In that test each of them threw out one real bug when it checked its own flags. When they swapped, they lost none. It was only 69 flags, so take it as a hint.
 - **Tell the model what you already know.** Put checked facts about your project in `tools/facts/<folder name>.md` and they are used every time.
 
 ## What came out of the Litecoin hunt
@@ -158,9 +170,10 @@ Some other findings went to the Litecoin team privately and aren't described her
 |---|---|
 | `glitch.py` | The one command: tests your model, then looks for bugs with the three tools |
 | `practice/` | The test: code that is broken on purpose, with ten planted bugs, ten good look-alikes and the answer key |
+| `locks/` | The long test: a small program with 34 planted bugs, six good copies, one page of rules, and every answer of our two models |
 | `tools/` | The three tools, and the facts every run gets |
 | `data/` | Our scan counts and every graded vote (193, then 153 fresh ones) as plain tables, with a script to try your own sorting rule on them |
-| `docs/` | The website, the beginner page and the game |
+| `docs/` | The website, the beginner page, the lock page and the game |
 | `tests/` | Quick tests that need no AI: `python3 -m unittest discover tests` |
 | `SECURITY.md` | How to tell us about a security problem in these tools |
 
@@ -172,7 +185,7 @@ Run it on code you care about, then open an issue here with your numbers: which 
 
 ## License
 
-The code is under the [MIT license](LICENSE). The data and the text are under [CC BY 4.0](LICENSE-DATA). The pictures, the two characters and the song belong to sailorpepe and aren't part of either license, so please ask first. The fonts in `docs/fonts/` belong to their makers and come under the [SIL Open Font License](docs/fonts/LICENSE.txt).
+The code is under the [MIT license](LICENSE). The data and the text are under [CC BY 4.0](LICENSE-DATA). The pictures, the two characters and the song belong to sailorpepe and aren't part of either license, so please ask first. The small program in `locks/` and the 34 ways to break it come from [a public note by Anthropic](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade), under MIT or CC0 1.0. The fonts in `docs/fonts/` belong to their makers and come under the [SIL Open Font License](docs/fonts/LICENSE.txt).
 
 The two characters are the Oracle and the Liquidator from [The Undesirables](https://the-undesirables.com), sailorpepe's own collection. The main command is called `glitch.py` because a glitch is a small bug.
 

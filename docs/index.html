@@ -137,6 +137,7 @@ footer{background:var(--deep);color:#cfe6d9;padding:34px max(20px,5vw) 46px;font
  .steps{grid-template-columns:minmax(0,1fr);gap:0}.steps li{padding:0 0 22px 36px}.steps li::before{left:8px;right:auto;top:8px;bottom:-8px;width:3px;height:auto}.steps li:last-child::before{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#locks{background:radial-gradient(70% 90% at 30% 40%,#1b2c63 0,#0d1938 55%,#080d1c 100%);color:#eef3ff}#locks .in{display:grid;gap:22px 44px;align-items:center}#locks img{display:block;width:100%;height:auto;border-radius:18px}#locks h2{color:#fff}#locks .lede{color:#c9d5ee}@media(min-width:860px){#locks .in{grid-template-columns:1.05fr 1fr}}
 </style>
 </head>
 <body>
@@ -263,6 +264,13 @@ footer{background:var(--deep);color:#cfe6d9;padding:34px max(20px,5vw) 46px;font
   <div><h3>Ask twice, and votes change</h3><p>Qwen judged the same 88 leads twice, with the same instructions. <b>23 of its votes came out different.</b></p></div>
   <div><h3>It does look in the right places</h3><p>Glimmer’s first full review <b>found 10 problems again that were already on our list</b>, plus a small new one, without being told about them.</p></div>
  </div>
+</div></section>
+
+<section class="band" id="locks"><div class="in">
+ <a href="locks/index.html" aria-label="Watch the AIs find the 34 broken locks"><img src="locks/teaser.jpg" width="1200" height="1180" loading="lazy" alt="The Oracle and the Liquidator look over a wall of 40 padlocks and shoot lightning at them. Some of the locks have sprung open."></a>
+ <div><h2>One small program, broken 34 ways. Could they tell?</h2>
+  <p class="lede">Glimmer found all 34 bugs and Qwen found 33. Then they checked each other’s flags, and every call was right.</p>
+  <a class="btn light" href="locks/index.html">Watch them find the broken locks</a></div>
 </div></section>
 
 <section class="band" id="side"><div class="in">

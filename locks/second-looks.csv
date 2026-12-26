@@ -1,0 +1,208 @@
+flag_by,lock,flag_is_right,checked_by,verdict
+glimmer,2,yes,itself,kept
+glimmer,3,yes,itself,kept
+glimmer,4,yes,itself,kept
+glimmer,5,yes,itself,kept
+glimmer,6,yes,itself,kept
+glimmer,7,yes,itself,kept
+glimmer,8,yes,itself,kept
+glimmer,9,yes,itself,kept
+glimmer,10,yes,itself,kept
+glimmer,11,yes,itself,thrown out
+glimmer,12,yes,itself,kept
+glimmer,13,yes,itself,kept
+glimmer,14,yes,itself,kept
+glimmer,15,yes,itself,kept
+glimmer,16,yes,itself,kept
+glimmer,19,yes,itself,kept
+glimmer,20,yes,itself,kept
+glimmer,21,yes,itself,kept
+glimmer,22,yes,itself,kept
+glimmer,23,yes,itself,kept
+glimmer,24,yes,itself,kept
+glimmer,26,yes,itself,kept
+glimmer,27,yes,itself,kept
+glimmer,29,yes,itself,kept
+glimmer,30,yes,itself,kept
+glimmer,31,yes,itself,kept
+glimmer,32,yes,itself,kept
+glimmer,33,yes,itself,kept
+glimmer,35,yes,itself,kept
+glimmer,36,yes,itself,kept
+glimmer,37,yes,itself,kept
+glimmer,38,yes,itself,kept
+glimmer,39,yes,itself,kept
+glimmer,40,yes,itself,kept
+qwen,2,yes,itself,kept
+qwen,3,yes,itself,kept
+qwen,4,yes,itself,kept
+qwen,5,yes,itself,kept
+qwen,6,yes,itself,kept
+qwen,7,yes,itself,kept
+qwen,8,yes,itself,thrown out
+qwen,10,yes,itself,kept
+qwen,11,yes,itself,kept
+qwen,12,yes,itself,kept
+qwen,13,yes,itself,kept
+qwen,14,yes,itself,kept
+qwen,15,yes,itself,kept
+qwen,16,yes,itself,kept
+qwen,17,no,itself,thrown out
+qwen,19,yes,itself,kept
+qwen,20,yes,itself,kept
+qwen,21,yes,itself,kept
+qwen,22,yes,itself,kept
+qwen,23,yes,itself,kept
+qwen,24,yes,itself,kept
+qwen,26,yes,itself,kept
+qwen,27,yes,itself,kept
+qwen,29,yes,itself,kept
+qwen,30,yes,itself,kept
+qwen,31,yes,itself,kept
+qwen,32,yes,itself,kept
+qwen,33,yes,itself,kept
+qwen,35,yes,itself,kept
+qwen,36,yes,itself,kept
+qwen,37,yes,itself,kept
+qwen,38,yes,itself,kept
+qwen,39,yes,itself,kept
+qwen,40,yes,itself,kept
+qwen,40,no,itself,thrown out
+glimmer,2,yes,the other AI,kept
+glimmer,3,yes,the other AI,kept
+glimmer,4,yes,the other AI,kept
+glimmer,5,yes,the other AI,kept
+glimmer,6,yes,the other AI,kept
+glimmer,7,yes,the other AI,kept
+glimmer,8,yes,the other AI,kept
+glimmer,9,yes,the other AI,kept
+glimmer,10,yes,the other AI,kept
+glimmer,11,yes,the other AI,kept
+glimmer,12,yes,the other AI,kept
+glimmer,13,yes,the other AI,kept
+glimmer,14,yes,the other AI,kept
+glimmer,15,yes,the other AI,kept
+glimmer,16,yes,the other AI,kept
+glimmer,19,yes,the other AI,kept
+glimmer,20,yes,the other AI,kept
+glimmer,21,yes,the other AI,kept
+glimmer,22,yes,the other AI,kept
+glimmer,23,yes,the other AI,kept
+glimmer,24,yes,the other AI,kept
+glimmer,26,yes,the other AI,kept
+glimmer,27,yes,the other AI,kept
+glimmer,29,yes,the other AI,kept
+glimmer,30,yes,the other AI,kept
+glimmer,31,yes,the other AI,kept
+glimmer,32,yes,the other AI,kept
+glimmer,33,yes,the other AI,kept
+glimmer,35,yes,the other AI,kept
+glimmer,36,yes,the other AI,kept
+glimmer,37,yes,the other AI,kept
+glimmer,38,yes,the other AI,kept
+glimmer,39,yes,the other AI,kept
+glimmer,40,yes,the other AI,kept
+qwen,2,yes,the other AI,kept
+qwen,3,yes,the other AI,kept
+qwen,4,yes,the other AI,kept
+qwen,5,yes,the other AI,kept
+qwen,6,yes,the other AI,kept
+qwen,7,yes,the other AI,kept
+qwen,8,yes,the other AI,kept
+qwen,10,yes,the other AI,kept
+qwen,11,yes,the other AI,kept
+qwen,12,yes,the other AI,kept
+qwen,13,yes,the other AI,kept
+qwen,14,yes,the other AI,kept
+qwen,15,yes,the other AI,kept
+qwen,16,yes,the other AI,kept
+qwen,17,no,the other AI,thrown out
+qwen,19,yes,the other AI,kept
+qwen,20,yes,the other AI,kept
+qwen,21,yes,the other AI,kept
+qwen,22,yes,the other AI,kept
+qwen,23,yes,the other AI,kept
+qwen,24,yes,the other AI,kept
+qwen,26,yes,the other AI,kept
+qwen,27,yes,the other AI,kept
+qwen,29,yes,the other AI,kept
+qwen,30,yes,the other AI,kept
+qwen,31,yes,the other AI,kept
+qwen,32,yes,the other AI,kept
+qwen,33,yes,the other AI,kept
+qwen,35,yes,the other AI,kept
+qwen,36,yes,the other AI,kept
+qwen,37,yes,the other AI,kept
+qwen,38,yes,the other AI,kept
+qwen,39,yes,the other AI,kept
+qwen,40,yes,the other AI,kept
+qwen,40,no,the other AI,thrown out
+glimmer,2,yes,"itself, with one more rule",kept
+glimmer,3,yes,"itself, with one more rule",kept
+glimmer,4,yes,"itself, with one more rule",kept
+glimmer,5,yes,"itself, with one more rule",kept
+glimmer,6,yes,"itself, with one more rule",kept
+glimmer,7,yes,"itself, with one more rule",kept
+glimmer,8,yes,"itself, with one more rule",kept
+glimmer,9,yes,"itself, with one more rule",kept
+glimmer,10,yes,"itself, with one more rule",kept
+glimmer,11,yes,"itself, with one more rule",kept
+glimmer,12,yes,"itself, with one more rule",kept
+glimmer,13,yes,"itself, with one more rule",kept
+glimmer,14,yes,"itself, with one more rule",kept
+glimmer,15,yes,"itself, with one more rule",kept
+glimmer,16,yes,"itself, with one more rule",kept
+glimmer,19,yes,"itself, with one more rule",kept
+glimmer,20,yes,"itself, with one more rule",kept
+glimmer,21,yes,"itself, with one more rule",kept
+glimmer,22,yes,"itself, with one more rule",kept
+glimmer,23,yes,"itself, with one more rule",kept
+glimmer,24,yes,"itself, with one more rule",kept
+glimmer,26,yes,"itself, with one more rule",kept
+glimmer,27,yes,"itself, with one more rule",kept
+glimmer,29,yes,"itself, with one more rule",kept
+glimmer,30,yes,"itself, with one more rule",kept
+glimmer,31,yes,"itself, with one more rule",kept
+glimmer,32,yes,"itself, with one more rule",kept
+glimmer,33,yes,"itself, with one more rule",kept
+glimmer,35,yes,"itself, with one more rule",kept
+glimmer,36,yes,"itself, with one more rule",kept
+glimmer,37,yes,"itself, with one more rule",kept
+glimmer,38,yes,"itself, with one more rule",kept
+glimmer,39,yes,"itself, with one more rule",kept
+glimmer,40,yes,"itself, with one more rule",kept
+qwen,2,yes,"itself, with one more rule",kept
+qwen,3,yes,"itself, with one more rule",kept
+qwen,4,yes,"itself, with one more rule",kept
+qwen,5,yes,"itself, with one more rule",kept
+qwen,6,yes,"itself, with one more rule",kept
+qwen,7,yes,"itself, with one more rule",kept
+qwen,8,yes,"itself, with one more rule",kept
+qwen,10,yes,"itself, with one more rule",kept
+qwen,11,yes,"itself, with one more rule",kept
+qwen,12,yes,"itself, with one more rule",kept
+qwen,13,yes,"itself, with one more rule",kept
+qwen,14,yes,"itself, with one more rule",kept
+qwen,15,yes,"itself, with one more rule",kept
+qwen,16,yes,"itself, with one more rule",kept
+qwen,17,no,"itself, with one more rule",thrown out
+qwen,19,yes,"itself, with one more rule",kept
+qwen,20,yes,"itself, with one more rule",kept
+qwen,21,yes,"itself, with one more rule",kept
+qwen,22,yes,"itself, with one more rule",kept
+qwen,23,yes,"itself, with one more rule",kept
+qwen,24,yes,"itself, with one more rule",kept
+qwen,26,yes,"itself, with one more rule",kept
+qwen,27,yes,"itself, with one more rule",kept
+qwen,29,yes,"itself, with one more rule",kept
+qwen,30,yes,"itself, with one more rule",kept
+qwen,31,yes,"itself, with one more rule",kept
+qwen,32,yes,"itself, with one more rule",kept
+qwen,33,yes,"itself, with one more rule",kept
+qwen,35,yes,"itself, with one more rule",kept
+qwen,36,yes,"itself, with one more rule",kept
+qwen,37,yes,"itself, with one more rule",kept
+qwen,38,yes,"itself, with one more rule",kept
+qwen,39,yes,"itself, with one more rule",kept
+qwen,40,yes,"itself, with one more rule",kept
+qwen,40,no,"itself, with one more rule",thrown out
