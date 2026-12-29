@@ -155,9 +155,9 @@ The rules were first written for coin software. `tools/facts/general.md` tells t
 |---|---|---|
 | [Leftover network dumps flood the debug log](https://github.com/litecoin-project/litecoin/issues/1189) | [Merged](https://github.com/litecoin-project/litecoin/pull/1190) | A free AI flagged it |
 | [Four small things that got worse since 0.21.5.8](https://github.com/litecoin-project/litecoin/issues/1191) | | Free AIs flagged them |
-| [Some wallets made on 0.21.5.x fail to load](https://github.com/litecoin-project/litecoin/issues/1199) | | A free AI flagged it |
+| [Some wallets made on 0.21.5.x fail to load](https://github.com/litecoin-project/litecoin/issues/1199) | **Our mistake**, taken back on December 28 | A free AI flagged it, and our check was wrong too |
 | [`joinpsbts` resets every input's `nSequence`](https://github.com/litecoin-project/litecoin/issues/1182) | [Open](https://github.com/litecoin-project/litecoin/pull/1183) | While checking a free AI's note |
-| [Most Bitcoin Core 24.1 and 24.2 fixes are missing](https://github.com/litecoin-project/litecoin/issues/1195) | [Open](https://github.com/litecoin-project/litecoin/pull/1196) | Comparing it with Bitcoin Core |
+| [Most Bitcoin Core 24.1 and 24.2 fixes are missing](https://github.com/litecoin-project/litecoin/issues/1195) | All 15 put in by the maintainer on December 28 | Comparing it with Bitcoin Core |
 | [Test report for macOS 26](https://github.com/litecoin-project/litecoin/issues/1128) | [Open](https://github.com/litecoin-project/litecoin/pull/1129) | Testing the release by hand |
 
 Some other findings went to the Litecoin team privately and aren't described here.
