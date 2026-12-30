@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lightning Bugs: free AI found real bugs in Litecoin</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070b1c'/%3E%3Cpath d='M18 3 8 18h7l-2 11 11-16h-7z' fill='%23cdff46'/%3E%3C/svg%3E">
-<meta name="description" content="Free AI models on one Mac read Litecoin’s next release for 83 hours and raised 2,893 flags. Most were false alarms. 16 fixes went into Litecoin after our reports. See every scan and score, or play the game.">
+<meta name="description" content="Free AI models on one Mac read Litecoin’s next release for 83 hours and raised 2,893 flags. Most were false alarms. 20 fixes went into Litecoin with our help. See every scan and score, or play the game.">
 <link rel="canonical" href="https://sailorpepe.github.io/lightning-bugs/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Lightning Bugs"><meta property="og:url" content="https://sailorpepe.github.io/lightning-bugs/">
 <meta property="og:title" content="Lightning Bugs: free AI found real bugs in Litecoin">
-<meta property="og:description" content="Free AI models on one Mac read Litecoin’s next release for 83 hours and raised 2,893 flags. Most were false alarms. 16 fixes went into Litecoin after our reports. See every scan and score, or play the game.">
+<meta property="og:description" content="Free AI models on one Mac read Litecoin’s next release for 83 hours and raised 2,893 flags. Most were false alarms. 20 fixes went into Litecoin with our help. See every scan and score, or play the game.">
 <meta property="og:image" content="https://sailorpepe.github.io/lightning-bugs/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The words Lightning Bugs in glowing lights at night. Lightning strikes one golden light above a house. Next to it: Free AI found real bugs in Litecoin.">
 <meta name="twitter:card" content="summary_large_image">
@@ -200,25 +200,36 @@ footer{background:var(--deep);color:#cfe6d9;padding:34px max(20px,5vw) 46px;font
 </svg>
 
 <section class="band" id="out"><div class="in">
- <h2>16 fixes went into Litecoin after our reports</h2>
- <p class="lede">A free AI noticed raw network data being dumped into Litecoin’s debug log. We reported it, sent the fix, and the maintainers merged it on 14 December. We also compared the release with Bitcoin Core and reported 15 fixes that were missing. The maintainer put in all 15 on 28 December.</p>
- <div class="fig"><div><b>6</b><span>issues filed with Litecoin</span></div><div><b>5</b><span>fixes offered</span></div><div class="hot"><b>16</b><span>fixes in Litecoin now</span></div><div><b>$0</b><span>in API costs for the scans</span></div></div>
+ <h2>20 fixes went into Litecoin with our help</h2>
+ <p class="lede">A free AI noticed raw network data being dumped into Litecoin’s debug log. We reported it, sent the fix, and the maintainers merged it on 14 December. We also compared the release with Bitcoin Core and reported 15 fixes that were missing. The maintainer put in all 15 on 28 December. On 30 December four more of our fixes went in: one for two bugs a free AI had flagged, and three for bugs other testers had reported. Five more were waiting for the team after that.</p>
+ <div class="fig"><div><b>9</b><span>issues filed with Litecoin</span></div><div><b>12</b><span>fixes offered</span></div><div class="hot"><b>20</b><span>fixes in Litecoin now</span></div><div><b>$0</b><span>in API costs for the scans</span></div></div>
  <div class="rec">
   <div><h3>Flagged by a free AI</h3><ul>
    <li><a href="https://github.com/litecoin-project/litecoin/pull/1190">The fix for the debug log, plus small cleanups</a><span class="ok">merged</span></li>
    <li><a href="https://github.com/litecoin-project/litecoin/issues/1189">Leftover network dumps flood debug.log</a><span>issue, open</span></li>
    <li><a href="https://github.com/litecoin-project/litecoin/issues/1191">Four small things that got worse since 0.21.5.8</a><span>issue, open</span></li>
-   <li><a href="https://github.com/litecoin-project/litecoin/issues/1199">Some wallets made on 0.21.5.x fail to load</a><span>our mistake, taken back</span></li></ul></div>
+   <li><a href="https://github.com/litecoin-project/litecoin/issues/1199">Some wallets made on 0.21.5.x fail to load</a><span>our mistake, taken back</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1214">Fix the checks for inputs you pick by hand</a><span class="ok">merged</span></li></ul></div>
   <div><h3>Found by Claude while checking one of its notes</h3><ul>
    <li><a href="https://github.com/litecoin-project/litecoin/issues/1182">joinpsbts resets every input’s nSequence</a><span>issue, open</span></li>
-   <li><a href="https://github.com/litecoin-project/litecoin/pull/1183">Keep each input’s nSequence when joining</a><span>fix, open</span></li></ul></div>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1183">Keep each input’s nSequence when joining</a><span>fix, open</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/issues/1210">The wallet app stops on “Create Unsigned”</a><span>issue, open</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1215">Make “Create Unsigned” work with private coins</a><span>fix, open</span></li></ul></div>
   <div><h3>Found by testing the release by hand</h3><ul>
    <li><a href="https://github.com/litecoin-project/litecoin/issues/1128">Test report for macOS 26 on Apple Silicon</a><span>issue, open</span></li>
-   <li><a href="https://github.com/litecoin-project/litecoin/pull/1129">Make it build with the macOS 26 SDK</a><span>fix, open</span></li></ul></div>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1129">Make it build with the macOS 26 SDK</a><span>fix, open</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/issues/1219">A crash in a wallet command</a><span>issue, open</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/issues/1220">Where 14 open reports stand today</a><span>issue, open</span></li></ul></div>
   <div><h3>Found by comparing it with Bitcoin Core’s fixes</h3><ul>
    <li><a href="https://github.com/litecoin-project/litecoin/issues/1195">Most Bitcoin Core 24.1 and 24.2 fixes are missing</a><span class="ok">all 15 put in</span></li>
    <li><a href="https://github.com/litecoin-project/litecoin/pull/1196">Bring those fixes over</a><span>no longer needed</span></li>
    <li><a href="https://github.com/litecoin-project/litecoin/pull/1205">Open saved payment files in the wallet window</a><span>no longer needed</span></li></ul></div>
+  <div><h3>Fixes for bugs other testers had reported</h3><ul>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1211">Linux nodes get connections again</a><span class="ok">merged</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1212">Private payments without change</a><span class="ok">merged</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1213">Private payments of zero, and sending everything</a><span class="ok">merged</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1216">Raising the fee of private payments</a><span>fix, open</span></li>
+   <li><a href="https://github.com/litecoin-project/litecoin/pull/1221">Sending everything: a crash, limits and fees</a><span>fix, open</span></li></ul></div>
  </div>
  <p class="note">Some other findings went to the maintainers privately and stay out of this page. One public report was wrong: #1199. The old version can’t even make the kind of wallet it was about. Trying it with the real old version showed that, and we took the report back on 28 December. It came out of a separate check, so it isn’t one of the 193 lights.</p>
 </div></section>
@@ -229,7 +240,7 @@ footer{background:var(--deep);color:#cfe6d9;padding:34px max(20px,5vw) 46px;font
  <div class="key"><span><i class="kf"></i>flags</span><span><i class="kr"></i>checked by Claude</span><span><i class="kx"></i>real</span></div>
  <table class="led"><thead><tr><th>What we asked</th><th class="h">Scans</th><th class="h">Hours</th><th>Flags</th><th>Checked</th><th>Real</th></tr></thead><tbody id="led"></tbody><tfoot id="ledsum"></tfoot></table>
  <p class="note">“Real” means a true fault in the release that wasn’t on our list yet. Most are tiny, like a wrong word in a help text, and several flags can point at the same fault. The other 1,286 flags were dropped by a second free AI, are still waiting, or were handled separately.</p>
- <p class="note">The ten-hour hunt of 13 December is the one in our first video: 51 findings, and one of them became the fix that is now in Litecoin.</p>
+ <p class="note">The ten-hour hunt of 13 December is the one in our first video: 51 findings, and one of them became the first fix that went into Litecoin.</p>
 </div></section>
 
 <section class="band" id="rules"><div class="in">

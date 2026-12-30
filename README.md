@@ -4,7 +4,7 @@
 
 **Free AI models on your own computer read code and flag what looks wrong. Most flags are false alarms. These tools help you find the few that aren't.**
 
-We pointed them at the next release of Litecoin, on one Mac, for 83 hours. They raised 2,893 flags. Claude, a paid AI, checked 1,607 of them: 136 were real mistakes, most of them tiny. One of them became [a fix that is now in Litecoin](https://github.com/litecoin-project/litecoin/pull/1190).
+We pointed them at the next release of Litecoin, on one Mac, for 83 hours. They raised 2,893 flags. Claude, a paid AI, checked 1,607 of them: 136 were real mistakes, most of them tiny. Fixes for what the free AIs found are in Litecoin now: [the first](https://github.com/litecoin-project/litecoin/pull/1190) since December 14, [the second](https://github.com/litecoin-project/litecoin/pull/1214) since December 30.
 
 Your code never leaves your computer, and there is no bill per use. It's free, as is, and at your own risk: please read [the small print](#the-small-print).
 
@@ -159,6 +159,13 @@ The rules were first written for coin software. `tools/facts/general.md` tells t
 | [`joinpsbts` resets every input's `nSequence`](https://github.com/litecoin-project/litecoin/issues/1182) | [Open](https://github.com/litecoin-project/litecoin/pull/1183) | While checking a free AI's note |
 | [Most Bitcoin Core 24.1 and 24.2 fixes are missing](https://github.com/litecoin-project/litecoin/issues/1195) | All 15 put in by the maintainer on December 28 | Comparing it with Bitcoin Core |
 | [Test report for macOS 26](https://github.com/litecoin-project/litecoin/issues/1128) | [Open](https://github.com/litecoin-project/litecoin/pull/1129) | Testing the release by hand |
+| [A crash in a wallet command](https://github.com/litecoin-project/litecoin/issues/1219) | | Testing the release by hand |
+| [Where 14 open reports stand](https://github.com/litecoin-project/litecoin/issues/1220) | | Trying them again on the newest code |
+| [Linux nodes get no connections from outside](https://github.com/litecoin-project/litecoin/issues/1157) | [Merged](https://github.com/litecoin-project/litecoin/pull/1211) on December 30 | Another tester reported it, the fix is ours |
+| Two bugs with inputs you pick by hand | [Merged](https://github.com/litecoin-project/litecoin/pull/1214) on December 30 | A free AI flagged both |
+| [The wallet app stops on "Create Unsigned"](https://github.com/litecoin-project/litecoin/issues/1210) | [Open](https://github.com/litecoin-project/litecoin/pull/1215) | While checking free AIs' notes |
+| Private payments [without change](https://github.com/litecoin-project/litecoin/issues/1139), [of zero](https://github.com/litecoin-project/litecoin/issues/1192) and [with a higher fee](https://github.com/litecoin-project/litecoin/issues/1181) | Merged on December 30: [1](https://github.com/litecoin-project/litecoin/pull/1212), [2](https://github.com/litecoin-project/litecoin/pull/1213). Open: [3](https://github.com/litecoin-project/litecoin/pull/1216) | Other testers reported them, the fixes are ours |
+| Sending everything: a crash, limits and fees | [Open](https://github.com/litecoin-project/litecoin/pull/1221) | The Litecoin team's notes on two of these fixes |
 
 Some other findings went to the Litecoin team privately and aren't described here.
 
