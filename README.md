@@ -134,7 +134,7 @@ The rules were first written for coin software. `tools/facts/general.md` tells t
 3. **Search the project's issues.** Someone may have found it already.
 4. **If it could cost someone money, crash other people's computers or leak something private, report it privately.** Look for a `SECURITY.md` file. Don't open a public issue.
 5. **Send few reports, and keep them short.** The people reading them have limited time.
-6. **Look up the project's rules for AI before you send a change.** Some projects don't want AI-made changes. Litecoin takes them if they're correct, fix something serious, are cleanly made, and you understand them.
+6. **Look up the project's rules for AI before you send a change.** Some projects don't want AI-made changes. Others take them if they're correct, cleanly made, and you understand them. Keep small fixes apart, so the project can leave any of them out.
 7. **Write it in your own words.** People stop reading when a report sounds like a machine wrote it.
 8. **Never use a bug against anyone.** Tell the makers and let them fix it.
 
@@ -174,6 +174,7 @@ The rules were first written for coin software. `tools/facts/general.md` tells t
 | [Private coins missing](https://github.com/litecoin-project/litecoin/issues/1228) after restoring a backup | [Open](https://github.com/litecoin-project/litecoin/pull/1235) | The Litecoin team reported it and asked for the fix |
 | A broken backup file could delete other wallets | [Open](https://github.com/litecoin-project/litecoin/pull/1236) | Comparing it with Bitcoin Core |
 | [Backing up a wallet](https://github.com/litecoin-project/litecoin/issues/1143) works again after a restart | [Open](https://github.com/litecoin-project/litecoin/pull/1237) | Another tester reported it, the fix is ours |
+| Small fixes for seven open reports | [Open](https://github.com/litecoin-project/litecoin/pull/1238) | The Litecoin team and other testers reported them. One of the fixes is Bitcoin Core's |
 
 Some other findings went to the Litecoin team privately and aren't described here.
 
