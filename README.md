@@ -161,22 +161,28 @@ The rules were first written for coin software. `tools/facts/general.md` tells t
 | [`joinpsbts` resets every input's `nSequence`](https://github.com/litecoin-project/litecoin/issues/1182) | [Open](https://github.com/litecoin-project/litecoin/pull/1183) | While checking a free AI's note |
 | [Most Bitcoin Core 24.1 and 24.2 fixes are missing](https://github.com/litecoin-project/litecoin/issues/1195) | All 15 put in by the maintainer on December 28 | Comparing it with Bitcoin Core |
 | [Test report for macOS 26](https://github.com/litecoin-project/litecoin/issues/1128) | [Open](https://github.com/litecoin-project/litecoin/pull/1129) | Testing the release by hand |
-| [A crash in a wallet command](https://github.com/litecoin-project/litecoin/issues/1219) | [Open](https://github.com/litecoin-project/litecoin/pull/1222) | Testing the release by hand |
+| [A crash in a wallet command](https://github.com/litecoin-project/litecoin/issues/1219) | [Merged](https://github.com/litecoin-project/litecoin/pull/1222) on December 31 | Testing the release by hand |
 | [Where 14 open reports stand](https://github.com/litecoin-project/litecoin/issues/1220) | | Trying them again on the newest code |
 | [Linux nodes get no connections from outside](https://github.com/litecoin-project/litecoin/issues/1157) | [Merged](https://github.com/litecoin-project/litecoin/pull/1211) on December 30 | Another tester reported it, the fix is ours |
 | Two bugs with inputs you pick by hand | [Merged](https://github.com/litecoin-project/litecoin/pull/1214) on December 30 | A free AI flagged both |
 | [The wallet app stops on "Create Unsigned"](https://github.com/litecoin-project/litecoin/issues/1210) | [Merged](https://github.com/litecoin-project/litecoin/pull/1215) on December 30 | While checking free AIs' notes |
 | Private payments [without change](https://github.com/litecoin-project/litecoin/issues/1139), [of zero](https://github.com/litecoin-project/litecoin/issues/1192) and [with a higher fee](https://github.com/litecoin-project/litecoin/issues/1181) | Merged on December 30: [1](https://github.com/litecoin-project/litecoin/pull/1212), [2](https://github.com/litecoin-project/litecoin/pull/1213), [3](https://github.com/litecoin-project/litecoin/pull/1216) | Other testers reported them, the fixes are ours |
 | Sending everything: a crash, limits and fees | [Merged](https://github.com/litecoin-project/litecoin/pull/1221) on December 30 | The Litecoin team's notes on two of these fixes |
-| [Folder names with letters like é on Windows](https://github.com/litecoin-project/litecoin/issues/1202) | [Open](https://github.com/litecoin-project/litecoin/pull/1229) | Another tester reported it, the fix is ours |
-| A warning before you share a payment file | [Open](https://github.com/litecoin-project/litecoin/pull/1232) | The Litecoin team reported it and asked for the fix |
-| More Bitcoin Core fixes for one wallet command | [Open](https://github.com/litecoin-project/litecoin/pull/1223) | Comparing it with Bitcoin Core |
+| [Folder names with letters like é on Windows](https://github.com/litecoin-project/litecoin/issues/1202) | [Merged](https://github.com/litecoin-project/litecoin/pull/1229) on December 31 | Another tester reported it, the fix is ours |
+| A warning before you share a payment file | [Merged](https://github.com/litecoin-project/litecoin/pull/1232) on December 31 | The Litecoin team reported it and asked for the fix |
+| More Bitcoin Core fixes for one wallet command | [Merged](https://github.com/litecoin-project/litecoin/pull/1223) on December 31 | Comparing it with Bitcoin Core |
 | [Private coins missing](https://github.com/litecoin-project/litecoin/issues/1228) after restoring a backup | [Open](https://github.com/litecoin-project/litecoin/pull/1235) | The Litecoin team reported it and asked for the fix |
 | A broken backup file could delete other wallets | [Open](https://github.com/litecoin-project/litecoin/pull/1236) | Comparing it with Bitcoin Core |
 | [Backing up a wallet](https://github.com/litecoin-project/litecoin/issues/1143) works again after a restart | [Open](https://github.com/litecoin-project/litecoin/pull/1237) | Another tester reported it, the fix is ours |
 | Small fixes for seven open reports | [Open](https://github.com/litecoin-project/litecoin/pull/1238) | The Litecoin team and other testers reported them. One of the fixes is Bitcoin Core's |
+| The wallet window could freeze, or crash on closing | [Open](https://github.com/litecoin-project/litecoin/pull/1241) | Testing the wallet window. Three of the five fixes are Bitcoin Core's |
+| Safer conversion of old wallets | [Open](https://github.com/litecoin-project/litecoin/pull/1242) | Other testers reported it. Two of the fixes are Bitcoin Core's |
+| Fee estimates and fee increases with private payments | [Open](https://github.com/litecoin-project/litecoin/pull/1243) | The Litecoin team reported [both](https://github.com/litecoin-project/litecoin/issues/1233) [problems](https://github.com/litecoin-project/litecoin/issues/1234), the fixes are ours |
+| Newer built-in values for the chain | [Open](https://github.com/litecoin-project/litecoin/pull/1244) | Comparing it with the last release |
+| Small fixes for 16 more open reports | [Open](https://github.com/litecoin-project/litecoin/pull/1245) | Other testers reported them. One of the checks is Bitcoin Core's |
+| [Quick shutdown](https://github.com/litecoin-project/litecoin/issues/1187) on computers with little memory | [Open](https://github.com/litecoin-project/litecoin/pull/1247) | Another tester reported it, the fix is ours |
 
-Some other findings went to the Litecoin team privately and aren't described here.
+This is where each one stood on January 1, 2027. The links show today's state. Some other findings went to the Litecoin team privately and aren't described here.
 
 **Who did what:** the free models (Qwen 4, Muse Glimmer 1.5 and NVIDIA's Nemotron) did the reading. Claude, a paid model, checked their flags. A person approved every report before it was sent.
 
